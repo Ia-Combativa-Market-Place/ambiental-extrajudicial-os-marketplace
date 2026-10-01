@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ambiental-extrajudicial-os-marketplace",
+  "description": "Apoio ao advogado do autuado ou empreendedor não rural em processo administrativo ambiental, com 24 skills, fontes locais e revisão humana.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "ambiental-extrajudicial-os",
+      "source": "./ambiental-extrajudicial-os",
+      "description": "Apoio ao advogado do autuado ou empreendedor não rural em processo administrativo ambiental, com 24 skills, fontes locais e revisão humana.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}

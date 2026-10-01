@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ambiental-extrajudicial-os",
+  "description": "Apoio documental ao advogado do autuado ou empreendedor não rural em processo ambiental administrativo e sua anulatória conexa, com fontes locais e revisão humana.",
+  "owner": {
+    "name": "Luis Sbroggio",
+    "email": "luis@sbroggio.io"
+  },
+  "plugins": [
+    {
+      "name": "ambiental-extrajudicial-os",
+      "source": "./",
+      "description": "Apoio documental ao advogado do autuado ou empreendedor não rural em processo ambiental administrativo e sua anulatória conexa, com fontes locais e revisão humana.",
+      "author": {
+        "name": "Luis Sbroggio",
+        "email": "luis@sbroggio.io"
+      },
+      "version": "0.1.0"
+    }
+  ]
+}
