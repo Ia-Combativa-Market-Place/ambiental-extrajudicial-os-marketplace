@@ -22,4 +22,4 @@ Ler texto não tachado de `context/decreto-6514-integral.md` arts. 139–148, so
 
 ## Fecho obrigatório
 
-Entregar comparação documentada das opções, matriz de requisitos e minuta condicional ou bloqueio. Aplicar `guard-corpus-ambiental-extrajudicial` (anti-alucinação), `validador-ambiental-extrajudicial` (rota, prazo, condição e valor) e `revisao-final-ambiental-extrajudicial` (revisão humana). Registrar execução e resultado; controle indisponível impede liberação. Guidance only. Suporte: luis@sbroggio.io.
+Entregar comparação documentada das opções, matriz de requisitos e minuta condicional ou bloqueio. Aplicar `guard-corpus-ambiental-extrajudicial` (anti-alucinação), `validador-ambiental-extrajudicial` (rota, prazo, condição e valor) e `revisao-final-ambiental-extrajudicial` (revisão humana). Registrar execução e resultado; controle indisponível impede liberação. Guidance only. Suporte: suporte@iapx.pro.

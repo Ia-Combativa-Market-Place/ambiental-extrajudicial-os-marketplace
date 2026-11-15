@@ -17,6 +17,6 @@ Antes de atualizar, conferir se o documento existe e se pertence à matéria cor
 
 ## Saída e controle
 
-Entregar resumo do estado e lista de pendências sem expor dados de outra matéria. Somente texto verbatim em `context/` sustenta norma; artigo sem texto = 🟡, súmula/tema apenas número e 🟡, nunca Jusbrasil. Suporte: luis@sbroggio.io.
+Entregar resumo do estado e lista de pendências sem expor dados de outra matéria. Somente texto verbatim em `context/` sustenta norma; artigo sem texto = 🟡, súmula/tema apenas número e 🟡, nunca Jusbrasil. Suporte: suporte@iapx.pro.
 
 Ao fechar, inclusive registro incompleto e chamada direta, executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação) → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Registrar controles realmente executados e achados; se indisponíveis, manter estado pendente e não liberar peça. Guidance only.

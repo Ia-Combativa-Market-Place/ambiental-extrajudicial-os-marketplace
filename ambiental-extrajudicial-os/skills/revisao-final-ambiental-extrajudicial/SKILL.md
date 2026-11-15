@@ -23,4 +23,4 @@ Reconciliar cada fato, data de ciência, prazo, valor, custo, obrigação, poder
 
 ## R4 — Sigilo, resultado e revisão humana
 
-Confirmar pasta privada externa por cliente/matéria, ausência de envio externo não autorizado e ausência de dados de cliente no source. Emitir quadro de achados com severidade, correção e estado: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE`, `PENDENTE DE ROTA` ou `BLOQUEADO`. Achado material bloqueia minuta até correção e repetição de guard, validador e R1–R4. Mesmo sem achados, exigir decisão e revisão do advogado antes de uso; não protocolar, assinar ou publicar. Suporte: luis@sbroggio.io.
+Confirmar pasta privada externa por cliente/matéria, ausência de envio externo não autorizado e ausência de dados de cliente no source. Emitir quadro de achados com severidade, correção e estado: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE`, `PENDENTE DE ROTA` ou `BLOQUEADO`. Achado material bloqueia minuta até correção e repetição de guard, validador e R1–R4. Mesmo sem achados, exigir decisão e revisão do advogado antes de uso; não protocolar, assinar ou publicar. Suporte: suporte@iapx.pro.

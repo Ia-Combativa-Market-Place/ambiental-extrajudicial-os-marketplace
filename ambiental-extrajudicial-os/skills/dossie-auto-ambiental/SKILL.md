@@ -23,4 +23,4 @@ Receba procuração/identificação do autuado, auto e anexos integrais, termo d
 
 Use `DOSSIÊ INCOMPLETO` ou `DOSSIÊ SUFICIENTE PARA ANÁLISE`, este último só quando os atos e a prova essenciais foram conferidos. A suficiência documental não prova procedência. Bloqueie valor sem base e ato, prazo sem ciência e rito, e conclusão técnica sem prova.
 
-Ao final, inclusive com bloqueio, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Se algum controle não existir ou não executar, registre revisão pendente e não libere peça. Guidance only. Suporte: luis@sbroggio.io.
+Ao final, inclusive com bloqueio, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Se algum controle não existir ou não executar, registre revisão pendente e não libere peça. Guidance only. Suporte: suporte@iapx.pro.

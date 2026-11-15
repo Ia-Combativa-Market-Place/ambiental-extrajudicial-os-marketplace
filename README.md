@@ -20,6 +20,6 @@ No Claude Desktop, abra os plugins do Cowork, adicione o marketplace `https://gi
 
 ## Escopo, suporte e licença
 
-O advogado confere documentos, fontes e versões antes de usar qualquer saída. O plugin não protocola, celebra TAC, obtém licença nem substitui o órgão ambiental ou a revisão profissional. Dados de clientes ficam em pasta privada por matéria, fora do repositório. Suporte: **luis@sbroggio.io**. Veja o [README do plugin](ambiental-extrajudicial-os/README.md).
+O advogado confere documentos, fontes e versões antes de usar qualquer saída. O plugin não protocola, celebra TAC, obtém licença nem substitui o órgão ambiental ou a revisão profissional. Dados de clientes ficam em pasta privada por matéria, fora do repositório. Suporte: **suporte@iapx.pro**. Veja o [README do plugin](ambiental-extrajudicial-os/README.md).
 
 Marketplace e plugin seguem a licença comercial de uso em [LICENSE](LICENSE), reproduzida em [LICENCA](ambiental-extrajudicial-os/LICENCA).

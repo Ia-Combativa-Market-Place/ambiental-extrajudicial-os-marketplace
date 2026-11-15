@@ -20,4 +20,4 @@ Confirme rota em `triagem-ambiental-extrajudicial`. Exija auto completo e anexos
 
 Entregue matriz por vício e diligência específica para cada lacuna. `PENDENTE DE PROVA` ou `PENDENTE DE FONTE` bloqueia conclusão dependente; não declare nulidade, reabertura de prazo ou arquivamento por presunção. Dados do cliente ficam em pasta privada externa por matéria.
 
-Ao final, inclusive se bloquear, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Controle indisponível mantém revisão pendente, sem peça liberada. Guidance only. Suporte: luis@sbroggio.io.
+Ao final, inclusive se bloquear, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Controle indisponível mantém revisão pendente, sem peça liberada. Guidance only. Suporte: suporte@iapx.pro.

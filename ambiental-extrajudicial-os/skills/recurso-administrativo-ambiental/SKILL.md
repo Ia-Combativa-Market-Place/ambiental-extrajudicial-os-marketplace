@@ -22,4 +22,4 @@ Conferir texto não tachado de `context/decreto-6514-integral.md` arts. 125–13
 
 ## Fecho
 
-Entregar cronologia, análise da decisão, fundamentos e contraprova, minuta revisável ou bloqueio. Executar `guard-corpus-ambiental-extrajudicial` para anti-alucinação, `validador-ambiental-extrajudicial` para rota/prazo/fase/pedido e `revisao-final-ambiental-extrajudicial` para revisão humana. Registrar status real; controle ausente impede liberação. Guidance only. Suporte: luis@sbroggio.io.
+Entregar cronologia, análise da decisão, fundamentos e contraprova, minuta revisável ou bloqueio. Executar `guard-corpus-ambiental-extrajudicial` para anti-alucinação, `validador-ambiental-extrajudicial` para rota/prazo/fase/pedido e `revisao-final-ambiental-extrajudicial` para revisão humana. Registrar status real; controle ausente impede liberação. Guidance only. Suporte: suporte@iapx.pro.

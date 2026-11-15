@@ -22,4 +22,4 @@ Receba auto, termo próprio da medida, fundamentos, descrição e delimitação 
 
 Entregue mapa de manutenção, revisão ou levantamento possível com melhor objeção do órgão e lacunas. Não redija pedido conclusivo nem anuncie desembargo, restituição ou suspensão obtidos sem ato, prova e rito aplicável. Valor e prazo final exigem base, ciência e norma do órgão. Guarde dados só em pasta privada externa por cliente/matéria.
 
-Ao final, inclusive com bloqueio, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Controle indisponível mantém revisão pendente, sem peça liberada. Guidance only. Suporte: luis@sbroggio.io.
+Ao final, inclusive com bloqueio, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Controle indisponível mantém revisão pendente, sem peça liberada. Guidance only. Suporte: suporte@iapx.pro.

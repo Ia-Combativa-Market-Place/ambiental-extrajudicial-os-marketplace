@@ -17,6 +17,6 @@ Montar opções em quadro `objetivo → via/instrumento → prazo e ciência com
 
 ## Saída e controle
 
-Entregar pauta de negociação, matriz de opções e contraproposta condicional para revisão humana, com estado e pendências. Somente verbatim de `context/` sustenta norma; artigo sem texto = 🟡, súmula/tema só número e 🟡, nunca Jusbrasil. Salvar caso em pasta privada externa por cliente/matéria; não contatar órgão ou serviço externo automaticamente. Suporte: luis@sbroggio.io.
+Entregar pauta de negociação, matriz de opções e contraproposta condicional para revisão humana, com estado e pendências. Somente verbatim de `context/` sustenta norma; artigo sem texto = 🟡, súmula/tema só número e 🟡, nunca Jusbrasil. Salvar caso em pasta privada externa por cliente/matéria; não contatar órgão ou serviço externo automaticamente. Suporte: suporte@iapx.pro.
 
 Ao fechar, inclusive saída bloqueada e chamada direta, executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação) → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Registrar achados e repetir após correção; controle indisponível impede liberar contraproposta. Guidance only.

@@ -20,4 +20,4 @@ Após `triagem-ambiental-extrajudicial`, atue pelo advogado do autuado/empreende
 
 Entregue matriz de competência, cenários contrários, lacunas e diligências. Prazo final, nulidade e pedido dependem da ciência, do ato concreto e do rito aplicável. Dados do caso ficam em pasta privada externa por cliente/matéria; nenhuma consulta ou envio externo sem autorização.
 
-Ao final, inclusive com bloqueio, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Controle indisponível significa revisão pendente, sem liberar peça. Guidance only. Suporte: luis@sbroggio.io.
+Ao final, inclusive com bloqueio, chame `guard-corpus-ambiental-extrajudicial` → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Controle indisponível significa revisão pendente, sem liberar peça. Guidance only. Suporte: suporte@iapx.pro.

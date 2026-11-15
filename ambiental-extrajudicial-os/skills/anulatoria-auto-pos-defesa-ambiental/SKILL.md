@@ -21,6 +21,6 @@ Receber mandato e polo do autuado, auto e anexos, processo administrativo integr
 
 ## Controle
 
-Somente texto verbatim em `context/` fundamenta; artigo sem texto = 🟡, súmula/tema só número e 🟡, nunca Jusbrasil. Dados do caso em pasta privada externa por cliente/matéria; sem protocolo ou envio automático. Suporte: luis@sbroggio.io.
+Somente texto verbatim em `context/` fundamenta; artigo sem texto = 🟡, súmula/tema só número e 🟡, nunca Jusbrasil. Dados do caso em pasta privada externa por cliente/matéria; sem protocolo ou envio automático. Suporte: suporte@iapx.pro.
 
 Ao fechar, inclusive bloqueio e chamada direta, executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação) → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Registrar achados e repetir após correção; indisponibilidade impede liberar petição. Guidance only.

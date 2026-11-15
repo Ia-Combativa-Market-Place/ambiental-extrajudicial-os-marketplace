@@ -21,6 +21,6 @@ Receber proposta integral, identificação e competência do órgão, processo a
 
 ## Entrega e controle
 
-Entregar auditoria ou contraproposta para revisão do advogado, com matriz, objeção mais forte, pendências e estado `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE FONTE`, `PENDENTE DE PROVA` ou `BLOQUEADO`. Somente texto verbatim em `context/` pode fundamentar; artigo sem texto = 🟡, súmula/tema apenas número e 🟡, nunca Jusbrasil. Dados do caso ficam em pasta privada externa por cliente/matéria; sem envio externo ou assinatura automática. Suporte: luis@sbroggio.io.
+Entregar auditoria ou contraproposta para revisão do advogado, com matriz, objeção mais forte, pendências e estado `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE FONTE`, `PENDENTE DE PROVA` ou `BLOQUEADO`. Somente texto verbatim em `context/` pode fundamentar; artigo sem texto = 🟡, súmula/tema apenas número e 🟡, nunca Jusbrasil. Dados do caso ficam em pasta privada externa por cliente/matéria; sem envio externo ou assinatura automática. Suporte: suporte@iapx.pro.
 
 Ao fechar, inclusive saída bloqueada e chamada direta, executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação) → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Registrar achados e repetir após correção; controle indisponível impede liberar minuta. Guidance only.

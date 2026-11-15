@@ -22,4 +22,4 @@ Ler redação não tachada em `context/decreto-6514-integral.md` arts. 95-A/95-B
 
 ## Saída e revisão
 
-Entregar linha do tempo, opções com provas e lacunas, recomendação condicional e peça apenas se fontes e escolha estiverem completas. Executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação), `validador-ambiental-extrajudicial` (rota, prazo, valores e fase) e `revisao-final-ambiental-extrajudicial` (revisão humana). Registrar resultado real; indisponibilidade bloqueia liberação. Guidance only. Suporte: luis@sbroggio.io.
+Entregar linha do tempo, opções com provas e lacunas, recomendação condicional e peça apenas se fontes e escolha estiverem completas. Executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação), `validador-ambiental-extrajudicial` (rota, prazo, valores e fase) e `revisao-final-ambiental-extrajudicial` (revisão humana). Registrar resultado real; indisponibilidade bloqueia liberação. Guidance only. Suporte: suporte@iapx.pro.

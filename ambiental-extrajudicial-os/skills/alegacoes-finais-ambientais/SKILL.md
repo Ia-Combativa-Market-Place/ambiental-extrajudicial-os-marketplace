@@ -22,4 +22,4 @@ Ler `context/decreto-6514-integral.md` arts. 118–125, sobretudo 120–122, e a
 
 ## Controle final
 
-Entregar cronologia, quadro de prova, minuta revisável ou pendências 🟡. Antes de concluir, aplicar `guard-corpus-ambiental-extrajudicial` (anti-alucinação de fonte/fato), `validador-ambiental-extrajudicial` (fase, prazo, rito, polo e pedido) e `revisao-final-ambiental-extrajudicial` (revisão humana). Anotar resultado real de cada controle; controle indisponível bloqueia liberação. Guidance only. Suporte: luis@sbroggio.io.
+Entregar cronologia, quadro de prova, minuta revisável ou pendências 🟡. Antes de concluir, aplicar `guard-corpus-ambiental-extrajudicial` (anti-alucinação de fonte/fato), `validador-ambiental-extrajudicial` (fase, prazo, rito, polo e pedido) e `revisao-final-ambiental-extrajudicial` (revisão humana). Anotar resultado real de cada controle; controle indisponível bloqueia liberação. Guidance only. Suporte: suporte@iapx.pro.

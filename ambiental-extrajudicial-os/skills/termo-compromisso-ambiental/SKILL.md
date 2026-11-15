@@ -17,6 +17,6 @@ Receber licença, exigência administrativa, relatório técnico, minuta, proces
 
 ## Saída e controle
 
-Entregar checklist ou minuta para revisão humana, marcando lacunas de fonte/prova e cláusulas inexequíveis. Só texto verbatim em `context/` fundamenta; artigo sem texto = 🟡, súmula/tema só número e 🟡, nunca Jusbrasil. Guardar caso em pasta privada externa por cliente/matéria; sem assinatura, protocolo ou envio externo automático. Suporte: luis@sbroggio.io.
+Entregar checklist ou minuta para revisão humana, marcando lacunas de fonte/prova e cláusulas inexequíveis. Só texto verbatim em `context/` fundamenta; artigo sem texto = 🟡, súmula/tema só número e 🟡, nunca Jusbrasil. Guardar caso em pasta privada externa por cliente/matéria; sem assinatura, protocolo ou envio externo automático. Suporte: suporte@iapx.pro.
 
 Ao fechar, inclusive bloqueio e chamada direta, executar `guard-corpus-ambiental-extrajudicial` (anti-alucinação) → `validador-ambiental-extrajudicial` → `revisao-final-ambiental-extrajudicial`. Registrar achados, corrigir e repetir; indisponibilidade impede liberar minuta. Guidance only.
