@@ -16,7 +16,7 @@ Confirme imóvel, TAC, defesa e ações conexas. Sem prova da rota: **PENDENTE D
 
 ## Instalação no Cowork
 
-No Claude Desktop, abra os plugins do Cowork, adicione o marketplace `https://github.com/sbroggioadv/ambiental-extrajudicial-os-marketplace` e instale **ambiental-extrajudicial-os**. Execute `/ambiental-extrajudicial-install` para configurar e `/ambiental-extrajudicial-master` para conduzir o caso.
+No Claude Desktop, abra os plugins do Cowork, adicione o marketplace `https://github.com/Ia-Combativa-Market-Place/ambiental-extrajudicial-os-marketplace` e instale **ambiental-extrajudicial-os**. Execute `/ambiental-extrajudicial-install` para configurar e `/ambiental-extrajudicial-master` para conduzir o caso.
 
 ## Escopo, suporte e licença
 
